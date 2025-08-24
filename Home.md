@@ -1,6 +1,6 @@
 # Sistema Gestión de Contenido
 
-# Grupo 17
+# Grupo 17 - RoomsyDevs
 ## Tienda Comercial profesional
 
 ## Integrantes:
