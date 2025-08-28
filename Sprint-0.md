@@ -64,13 +64,13 @@ Cada integrante documentó su instalación local de WordPress con capturas de pa
 | Día   | Actividad realizada                                | Estado       | Observaciones                        |
 |-------|----------------------------------------------------|--------------|--------------------------------------|
 | 21/08 | —                                                  |       | —                                    |
-| 22/08 | Lectura y repaso de las consignas del proyecto.                                                 | Completado              | —                                    |
-| 23/08 | Reunión grupal                                     | Completado   | Coordinación inicial con el equipo   |
+| 22/08 | Lectura y repaso de las consignas del proyecto.                                                 | Hecho              | —                                    |
+| 23/08 | Reunión grupal                                     | Hecho   | Coordinación inicial con el equipo   |
 | 24/08 | —                                                  | —            | —                                    |
-| 25/08 | Instalación de XAMPP y creación de base de datos   | Completado   | Base configurada en phpMyAdmin       |
-| 26/08 | Instalación de WordPress                           | Completado   | Usuario administrador creado con contraseña fuerte         |
-| 27/08 | Registro y publicación del enlace de evidencias de instalación en la Wiki        | Completado   | |
-| 28/08 | Clonación del repositorio y actualización de README.Actualización de la wiki con registro de tareas individuales.   | Completado   | |
+| 25/08 | Instalación de XAMPP y creación de base de datos   | Hecho   | Base configurada en phpMyAdmin       |
+| 26/08 | Instalación de WordPress                           | Hecho   | Usuario administrador creado con contraseña fuerte         |
+| 27/08 | Registro y publicación del enlace de evidencias de instalación en la Wiki        | Hecho   | |
+| 28/08 | Clonación del repositorio y actualización de README.Actualización de la wiki con registro de tareas individuales.   | Hecho  | |
 | 29/08 | —                                                  | —            | —                                    |
 
 ---
