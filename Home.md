@@ -3,7 +3,7 @@
 
 ## Integrantes:
 - **Ignacio Bentivoglio**
-- **Florencia Lorenzati**
+- **María Florencia Lorenzati**
 - **Sofia Desiree Martinez**
 - **Aguirre Griselda Leonor**
 - **Alonzo Maria Agustina**
