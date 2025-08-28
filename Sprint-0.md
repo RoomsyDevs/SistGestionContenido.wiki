@@ -90,3 +90,19 @@ Cada integrante documentó su instalación local de WordPress con capturas de pa
 | 29/08     |                     |              |                |
 
 ---
+
+### Ignacio Martín Bentivoglio
+
+| Día       | Actividad realizada | Estado       | Observaciones |
+|-----------|---------------------|--------------|----------------|
+| 21/08     | Lectura y repaso de las consignas del proyecto, primera revisión de la consigna de manera asincrónica. | Hecho | No |
+| 22/08     | Instalación de Xampp en Lubuntu y descarga de wordpress | Hecho | No |
+| 23/08     | Reunión grupal por meet: Organización de tareas y objetivos | Hecho | División de tareas en documento de google compartido |
+| 24/08     | Busqueda de referencias visuales para el diseño del sitio | Hecho | No |
+| 25/08     | Readaptación de idea “RoomsyDevs” para wordpress como ecommerce/portfolio | Hecho | No |
+| 26/08     |           -          |           -          |           -          |
+| 27/08     | Solución a error wordpress en instalación: “wp-config.php no se puede escribir”,  | Solucionado | No |
+| 28/08     | Añadí breve descripción del sitio en el readme, actualización de wiki | Hecho | No |
+| 29/08     |                   |              |                |
+
+---
