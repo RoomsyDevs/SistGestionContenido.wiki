@@ -1,7 +1,30 @@
 # Sprint 0 – RoomsyDevs: Puesta en Marcha, Repositorio y Documentación
+**Apertura:** jueves, 21 agosto 2025, 12:00 AM  
+**Cierre:** viernes, 29 agosto 2025, 11:59 PM  
+
+
 ## Objetivo del Sprint
 
 Establecer el entorno técnico local para el desarrollo del sitio web grupal en WordPress, organizar la documentación inicial del proyecto y definir la estructura base del repositorio.
+
+---
+
+## Participantes
+
+- Aguirre, Griselda Leonor  
+- Alonzo, María Agustina  
+- Bentivoglio, Ignacio Martín  
+- Lorenzati, María Florencia  
+- Martinez, Desiree Sofia  
+
+---
+
+## Reunión inicial
+
+- **Fecha:**  23/08
+- **Horario:** 19:30
+- **Duración:** 30min
+- **Formato:**  meet
 
 ---
 
@@ -14,9 +37,12 @@ Cada integrante documentó su instalación local de WordPress con capturas de pa
 - Login con usuario creado.
 - Vista del sitio como visitante.
 
-## Registro de instalación
+**Registro de instalación**
 - **María Florencia Lorenzati**: [link](https://docs.google.com/document/d/1LXEd9GfSo6rDsW_ivpCDFmlka-vRFTVrAqy2FQTGmFk/edit?usp=sharing)
 - **Ignacio Martín Bentivoglio**: [link](https://docs.google.com/document/d/1ZwsOoSnnulUlYM6qs15N3JM75yvFh3VfMJ5uuuVo_Vc/edit?usp=sharing)
 - **Griselda Leonor Aguirre**: [link](https://docs.google.com/document/d/136aSAUeCOPHA0xIqvxepYO58uaUCkYraANvyfyoBQg0/edit?usp=sharing)
-- **Alonzo María Agustina**[link](insertar link)
-- **Sofia Desiree Martinez**[link](insertar link)
+- **Alonzo María Agustina**: [link](insertar link)
+- **Sofia Desiree Martinez**: [link](insertar link)
+
+---
+
