@@ -73,3 +73,20 @@ Cada integrante documentó su instalación local de WordPress con capturas de pa
 | 28/08 | Clonación del repositorio y actualización de README.Actualización de la wiki con registro de tareas individuales.   | Completado   | |
 | 29/08 | —                                                  | —            | —                                    |
 
+---
+
+### María Florencia Lorenzati
+
+| Día       | Actividad realizada | Estado       | Observaciones |
+|-----------|---------------------|--------------|----------------|
+| 21/08     | Lectura y repaso de las consignas del proyecto. Instalación de Xampp y wordpress. Primera revisión de consigna asincrónico por wp. Readaptación de idea “RoomsyDevs” para wordpress como ecommerce/portfolio | Hecho | —            |
+| 22/08     |                    |              |                |
+| 23/08     | Reunión grupal por meet: Organización de tareas y objetivos | Hecho | División de tareas en documento de google compartido |
+| 24/08     | Creación repositorio. Actualización de wiki. | Hecho | Wiki iniciada. Repositorio sin conflictos. |
+| 25/08     |                     |              |                |
+| 26/08     |                     |              |                |
+| 27/08     | Reeinstalación de wordpress y creación de bd. Se subió evidencia individual de instalación a la wiki. Actualización de wiki. | Hecho | Error en Xampp solucionado. Base configurada en phpMyAdmin |
+| 28/08     | Clonación de repositorio y creación de rama develop. Se editó el readme y se añadió descripción del proyecto + integrantes. Actualización de wiki. | Hecho | README alineado con objetivos del Sprint 0. |
+| 29/08     |                     |              |                |
+
+---
