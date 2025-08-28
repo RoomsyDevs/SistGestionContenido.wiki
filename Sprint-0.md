@@ -28,6 +28,18 @@ Establecer el entorno técnico local para el desarrollo del sitio web grupal en 
 
 ---
 
+## Actividades realizadas
+
+- Instalación de XAMPP y WordPress en entorno local por cada integrante.  
+- Creación de la base de datos `bdroomsydevs` en phpMyAdmin.  
+- Configuración inicial del sitio: título, subtítulo y usuario administrador.  
+- Redacción colaborativa del `README.md` y esta Wiki.  
+- Subida de evidencias individuales de instalación.  
+- Definición preliminar de la estructura del sitio y menú principal.  
+- Creación de la rama `develop` como base para el trabajo colaborativo. 
+
+---
+
 ## Evidencias individuales
 
 Cada integrante documentó su instalación local de WordPress con capturas de pantalla. Las evidencias incluyen:
