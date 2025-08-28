@@ -101,8 +101,8 @@ Cada integrante documentó su instalación local de WordPress con capturas de pa
 | 24/08     | Busqueda de referencias visuales para el diseño del sitio | Hecho | No |
 | 25/08     | Readaptación de idea “RoomsyDevs” para wordpress como ecommerce/portfolio | Hecho | No |
 | 26/08     |           -          |           -          |           -          |
-| 27/08     | Solución a error wordpress en instalación: “wp-config.php no se puede escribir”,  | Solucionado | No |
-| 28/08     | Añadí breve descripción del sitio en el readme, actualización de wiki | Hecho | No |
+| 27/08     | Solución a error wordpress en instalación: “wp-config.php no se puede escribir” | Hecho | Se trataba de un error de permisos, ya solucionado y configurada la base de datos |
+| 28/08     | Añadí "Breve descripción del sitio" en el readme, actualización de wiki | Hecho | No |
 | 29/08     |                   |              |                |
 
 ---
