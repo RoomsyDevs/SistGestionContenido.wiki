@@ -69,7 +69,7 @@ Cada integrante documentó su instalación local de WordPress con capturas de pa
 | 24/08 | —                                                  | —            | —                                    |
 | 25/08 | Instalación de XAMPP y creación de base de datos   | Completado   | Base configurada en phpMyAdmin       |
 | 26/08 | Instalación de WordPress                           | Completado   | Usuario administrador creado         |
-| 27/08 | Registro de evidencias de instalación en la Wiki        | Completado   | Evidencia registrada en la Wiki/Drive|
+| 27/08 | Registro y publicación del enlace de evidencias de instalación en la Wiki        | Completado   | Evidencia registrada en la Wiki/Drive|
 | 28/08 | Clonación del repositorio y actualización de README  | Completado   | |
 | 29/08 | —                                                  | —            | —                                    |
 
