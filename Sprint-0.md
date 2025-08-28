@@ -63,8 +63,8 @@ Cada integrante documentó su instalación local de WordPress con capturas de pa
 
 | Día   | Actividad realizada                                | Estado       | Observaciones                        |
 |-------|----------------------------------------------------|--------------|--------------------------------------|
-| 21/08 | —                                                  | Completado         | —                                    |
-| 22/08 | Lectura y repaso de las consignas del proyecto.                                                 | —            | —                                    |
+| 21/08 | —                                                  |       | —                                    |
+| 22/08 | Lectura y repaso de las consignas del proyecto.                                                 | Completado              | —                                    |
 | 23/08 | Reunión grupal                                     | Completado   | Coordinación inicial con el equipo   |
 | 24/08 | —                                                  | —            | —                                    |
 | 25/08 | Instalación de XAMPP y creación de base de datos   | Completado   | Base configurada en phpMyAdmin       |
