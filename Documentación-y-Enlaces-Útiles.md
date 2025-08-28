@@ -1,5 +1,3 @@
-## Milestone actual **Sprint 0**
-
 ## Enlaces útiles y Documentación
 
 - **Repositorio principal**: [link](https://github.com/RoomsyDevs/SistGestionContenido)
