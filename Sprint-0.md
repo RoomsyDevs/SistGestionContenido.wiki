@@ -70,6 +70,6 @@ Cada integrante documentó su instalación local de WordPress con capturas de pa
 | 25/08 | Instalación de XAMPP y creación de base de datos   | Completado   | Base configurada en phpMyAdmin       |
 | 26/08 | Instalación de WordPress                           | Completado   | Usuario administrador creado con contraseña fuerte         |
 | 27/08 | Registro y publicación del enlace de evidencias de instalación en la Wiki        | Completado   | |
-| 28/08 | Clonación del repositorio y actualización de README  | Completado   | |
+| 28/08 | Clonación del repositorio y actualización de README.Actualización de la wiki con registro de tareas individuales.   | Completado   | |
 | 29/08 | —                                                  | —            | —                                    |
 
