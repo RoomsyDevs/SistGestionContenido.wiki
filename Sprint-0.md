@@ -57,6 +57,17 @@ Cada integrante documentó su instalación local de WordPress con capturas de pa
 - **Sofia Desiree Martinez**: [link](insertar link)
 
 ---
+
+## Organización del equipo
+
+Durante el Sprint 0 no se asignaron roles individuales. Las tareas fueron abordadas de forma colaborativa, priorizando la participación equitativa y el consenso grupal.
+
+La asignación formal de roles se definirá en el Sprint 1 y será documentada en esta Wiki.
+
+
+
+
+---
 ## Seguimiento Individual – Sprint 0  
 
 ### Griselda Leonor Aguirre  
