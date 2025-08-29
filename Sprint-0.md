@@ -53,7 +53,7 @@ Cada integrante documentó su instalación local de WordPress con capturas de pa
 - **María Florencia Lorenzati**: [link](https://docs.google.com/document/d/1LXEd9GfSo6rDsW_ivpCDFmlka-vRFTVrAqy2FQTGmFk/edit?usp=sharing)
 - **Ignacio Martín Bentivoglio**: [link](https://docs.google.com/document/d/1ZwsOoSnnulUlYM6qs15N3JM75yvFh3VfMJ5uuuVo_Vc/edit?usp=sharing)
 - **Griselda Leonor Aguirre**: [link](https://docs.google.com/document/d/136aSAUeCOPHA0xIqvxepYO58uaUCkYraANvyfyoBQg0/edit?usp=sharing)
-- **Alonzo María Agustina**: [link](insertar link)
+- **Alonzo María Agustina**: [link](https://docs.google.com/document/d/1OfauGpoWDtcxmUF1vPPhCiHNkEwfqwMd7pzQoyPUuZc/edit?usp=sharing)
 - **Sofia Desiree Martinez**: [link](insertar link)
 
 ---
@@ -115,5 +115,21 @@ La asignación formal de roles se definirá en el Sprint 1 y será documentada e
 | 27/08     | Solución a error wordpress en instalación: “wp-config.php no se puede escribir” | Hecho | Se trataba de un error de permisos, ya solucionado y configurada la base de datos |
 | 28/08     | Añadí "Breve descripción del sitio" en el readme, actualización de wiki | Hecho | No |
 | 29/08     |                   |              |                |
+
+---
+
+### Agustina Alonzo
+
+| Día   | Actividad realizada                                | Estado       | Observaciones                        |
+|-------|----------------------------------------------------|--------------|--------------------------------------|
+| 21/08 | —                                                  |       | —                                    |
+| 22/08 | Lectura y repaso de las consignas del proyecto.                                                 | Hecho              | —                                    |
+| 23/08 | Reunión grupal                                     | Hecho   | Coordinación inicial con el equipo   |
+| 24/08 | —                                                  | —            | —                                    |
+| 25/08 | Instalación de XAMPP    | Hecho   |        |
+| 26/08 | Solucion problemas de mysql y apache puertos                          | Hecho   |          |
+| 27/08 | Creacion de base de datos en phpmyadmin e instalacion de wordpress       | Hecho   | |
+| 28/08 | Actualización de README. Actualización de la wiki.   | Hecho  | |
+| 29/08 | —                                                  | —            | —                                    |
 
 ---
