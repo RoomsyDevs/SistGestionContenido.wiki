@@ -133,3 +133,19 @@ La asignación formal de roles se definirá en el Sprint 1 y será documentada e
 | 29/08 | —                                                  | —            | —                                    |
 
 ---
+
+### Sofia Desiree Martinez
+
+| Día       | Actividad realizada | Estado       | Observaciones |
+|-----------|---------------------|--------------|----------------|
+| 21/08     |                     |              |                |
+| 22/08     |                     |              |                |
+| 23/08     | Reunión grupal por meet   |   Hecho          |                |
+| 24/08     | Lectura y repaso de las consignas del proyecto  |    Hecho          |                |
+| 25/08     |                     |              |                |
+| 26/08     |Instalación de XAMPP y de wordpres, documentación del mismo  |  Hecho            |                |
+| 27/08     | ecommerce/portfolio en wordpress      |   Hecho           |                |
+| 28/08     | Clonar repositorio Actualización de README y la wiki.                    |   Hecho           |                |
+| 29/08     |                     |              |                |
+
+--
