@@ -54,7 +54,7 @@ Cada integrante documentó su instalación local de WordPress con capturas de pa
 - **Ignacio Martín Bentivoglio**: [link](https://docs.google.com/document/d/1ZwsOoSnnulUlYM6qs15N3JM75yvFh3VfMJ5uuuVo_Vc/edit?usp=sharing)
 - **Griselda Leonor Aguirre**: [link](https://docs.google.com/document/d/136aSAUeCOPHA0xIqvxepYO58uaUCkYraANvyfyoBQg0/edit?usp=sharing)
 - **Alonzo María Agustina**: [link](https://docs.google.com/document/d/1OfauGpoWDtcxmUF1vPPhCiHNkEwfqwMd7pzQoyPUuZc/edit?usp=sharing)
-- **Sofia Desiree Martinez**: [link](insertar link)
+- **Sofia Desiree Martinez**: [link](https://docs.google.com/document/d/1h4LylbRh0J5tVdh2SUlvyR4ZcTd4PjEl/edit#heading=h.4apa5ma2qaoj)
 
 ---
 
