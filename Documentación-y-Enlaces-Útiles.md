@@ -1,4 +1,4 @@
-## Milestone actual **Sprint 0**
+## Milestone actual **Sprint 1**
 
 ## Enlaces útiles y Documentación
 
