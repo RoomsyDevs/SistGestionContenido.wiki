@@ -52,4 +52,4 @@ Cada uno de los integrantes se encargó de una de las páginas y su propia pági
 - Lorenzati, María Florencia - Página **Presentación** y **CV propio**. Colaboré con la barra superior de navegación. 
 - Aguirre, Griselda Leonor - Página **Tecnologías** y **CV propio**
 - Alonzo, María Agustina - Página **Contactos** y **CV propio**
-- Martinez, Desiree Sofia -Página ** Exeriencia Laboral** y CV propio**
+- Martinez, Desiree Sofia -Página **Exeriencia Laboral** y **CV propio**
