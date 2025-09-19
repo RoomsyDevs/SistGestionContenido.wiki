@@ -36,6 +36,10 @@ Diseñar la estructura base del sitio web grupal en WordPress, crear las página
 - Subida de evidencias individuales de instalación.  
 - Se respetó la estética grupal y branding de RoomsyDevs.
 - Se contrató un servicio de hosting en Hostinger, incluyendo dominio ".site".
+- Se instaló el plugin Elementor.
+- Se instaló el tema Astra.
+- Se instaló el plugin "Simple History" para registrar los avances de cada integrante.
+- Se instaló el plugin "Duplicate Page" para replicar el modelo de CV.
 
 ---
 
@@ -45,7 +49,7 @@ Durante el Sprint 1 se asignaron roles y tareas, abordadas de forma colaborativa
 Cada uno de los integrantes se encargó de una de las páginas y su propia página de cv.
 
 - Bentivoglio, Ignacio Martín - Página **Home** y **Cv propio**
-- Lorenzati, María Florencia - Página **Presentación** y **Cv propio**
+- Lorenzati, María Florencia - Página **Presentación** y **Cv propio**. Colaboré con la barra superior de navegación. 
 - Aguirre, Griselda Leonor - Página **Servicios** y **Cv propio**
 - Alonzo, María Agustina
 - Martinez, Desiree Sofia
