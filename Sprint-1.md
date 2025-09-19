@@ -48,8 +48,8 @@ Diseñar la estructura base del sitio web grupal en WordPress, crear las página
 Durante el Sprint 1 se asignaron roles y tareas, abordadas de forma colaborativa, priorizando la participación equitativa y el consenso grupal.
 Cada uno de los integrantes se encargó de una de las páginas y su propia página de cv.
 
-- Bentivoglio, Ignacio Martín - Página **Home** y **Cv propio**
-- Lorenzati, María Florencia - Página **Presentación** y **Cv propio**. Colaboré con la barra superior de navegación. 
-- Aguirre, Griselda Leonor - Página **Servicios** y **Cv propio**
-- Alonzo, María Agustina
-- Martinez, Desiree Sofia
+- Bentivoglio, Ignacio Martín - Página **Home** y **CV propio**
+- Lorenzati, María Florencia - Página **Presentación** y **CV propio**. Colaboré con la barra superior de navegación. 
+- Aguirre, Griselda Leonor - Página **Tecnologías** y **CV propio**
+- Alonzo, María Agustina - Página **Contactos** y **CV propio"
+- Martinez, Desiree Sofia -Página
