@@ -35,9 +35,17 @@ Diseñar la estructura base del sitio web grupal en WordPress, crear las página
 - Cada integrante creó su página de CV personal desde su propio usuario. 
 - Subida de evidencias individuales de instalación.  
 - Se respetó la estética grupal y branding de RoomsyDevs.
+- Se contrató un servicio de hosting en Hostinger, incluyendo dominio ".site".
 
 ---
 
 ## Organización del equipo
 
 Durante el Sprint 1 se asignaron roles y tareas, abordadas de forma colaborativa, priorizando la participación equitativa y el consenso grupal.
+Cada uno de los integrantes se encargó de una de las páginas y su propia página de cv.
+
+- Bentivoglio, Ignacio Martín - Página **Home** y **Cv propio**
+- Lorenzati, María Florencia - Página **Presentación** y **Cv propio**
+- Aguirre, Griselda Leonor - Página **Servicios** y **Cv propio**
+- Alonzo, María Agustina
+- Martinez, Desiree Sofia
