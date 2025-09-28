@@ -55,7 +55,6 @@ Durante el Sprint 2 se mantienen los roles definidos en el Sprint anterior.
     → creación de categorías + descripción breve optimizada para SEO.  
   - Carga de etiquetas específicas para los productos, mejorando la navegación y el posicionamiento en buscadores.  
   - Configuración de imágenes representativas para cada servicio.  
-  - Redacción de notas de compra claras que explican el alcance del precio y el proceso de cotización.  
   - En el Home se añadieron botones en la sección creada en el sprint anterior: *“Servicios que ofrecemos en RoomsyDevs”*, enlazando directamente a cada servicio.
   - Se añadió la tienda en la barra de navegación.  
   - Creación de un cupón de descuento funcional y publicación como aviso destacado en la tienda.
