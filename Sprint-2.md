@@ -60,8 +60,6 @@ Durante el Sprint 2 se mantienen los roles definidos en el Sprint anterior.
   - Se añadió la tienda en la barra de navegación.  
   - Creación de un cupón de descuento funcional y publicación como aviso destacado en la tienda.
 
-- **Aguirre, Griselda Leonor** – Página **-**
-
 - Aguirre, Griselda Leonor - Página **-**
 
 - Alonzo, María Agustina - Página **-**
