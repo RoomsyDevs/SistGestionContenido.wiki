@@ -42,7 +42,23 @@
 Durante el Sprint 2 se mantienen los roles definidos en el Sprint anterior.
 
 - Bentivoglio, Ignacio Martín - Página **Tecnologías** (actualización), **Wordpress**, **Xampp** y **GitHub**. (Se agregan a submenú que se despliega de **Tecnologías** e hice la redacción técnica resumida de las tecnologias nuevas (html, css, python, bootstrap y mysql)
-- Lorenzati, María Florencia - Página **Woocommerce**
+
+- **Lorenzati, María Florencia** – Página **WooCommerce**  
+  - Instalación y activación del plugin WooCommerce para gestionar productos tipo servicio.  
+  - Creación de productos tipo servicio (UX/UI, Arquitectura de Sistemas, Branding, Desarrollo de Software, etc.).  
+  - Asignación de categorías y subcategorías para organizar los servicios.  
+    → creación de categorías + descripción breve optimizada para SEO.  
+  - Carga de etiquetas específicas para los productos, mejorando la navegación y el posicionamiento en buscadores.  
+  - Configuración de imágenes representativas para cada servicio.  
+  - Redacción de notas de compra claras que explican el alcance del precio y el proceso de cotización.  
+  - En el Home se añadieron botones en la sección creada en el sprint anterior: *“Servicios que ofrecemos en RoomsyDevs”*, enlazando directamente a cada servicio.
+  - Se añadió la tienda en la barra de navegación.  
+  - Creación de un cupón de descuento funcional y publicación como aviso destacado en la tienda.
+
+- **Aguirre, Griselda Leonor** – Página **-**
+
 - Aguirre, Griselda Leonor - Página **-**
+
 - Alonzo, María Agustina - Página **-**
+
 - Martinez, Desiree Sofia -Página **-**
