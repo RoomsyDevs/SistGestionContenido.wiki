@@ -59,7 +59,12 @@ Durante el Sprint 2 se mantienen los roles definidos en el Sprint anterior.
   - Se añadió la tienda en la barra de navegación.  
   - Creación de un cupón de descuento funcional y publicación como aviso destacado en la tienda.
 
-- Aguirre, Griselda Leonor - Página **-**
+- **Aguirre, Griselda Leonor** - Página **- Página **Blog Técnico** Categoria **Experiencia**
+  - Creación y vinculación de la categoría “Experiencia” para el blog Experiencia Laboral.
+  - Creación, redacción y publicación de la entrada del Blog de Experiencia Laboral, “Aprendizaje Colaborativo en Entornos de Prueba”.
+  - Creación y configuración de etiquetas en el blog, asignándolas a las entradas según las tecnologías y temas tratados.
+  - Elaboración y redacción de las descripciones de las tecnologías CSS y Python, con estructura explicativa (¿Qué es? ¿Para qué sirve? ¿Cómo la usamos en RoomsyDevs?).
+  - Participación en el testeo general del sitio, revisando enlaces internos, menús, idioma y redacción de las secciones para garantizar coherencia. 
 
 - Alonzo, María Agustina - Página **-**
 
