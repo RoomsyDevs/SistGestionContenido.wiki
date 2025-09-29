@@ -59,7 +59,7 @@ Durante el Sprint 2 se mantienen los roles definidos en el Sprint anterior.
   - Se añadió la tienda en la barra de navegación.  
   - Creación de un cupón de descuento funcional y publicación como aviso destacado en la tienda.
 
-- **Aguirre, Griselda Leonor** - Página **- Página **Blog Técnico** Categoria **Experiencia**
+- **Aguirre, Griselda Leonor** - Página **Blog Técnico** Categoria **Experiencia**
   - Creación y vinculación de la categoría “Experiencia” para el blog Experiencia Laboral.
   - Creación, redacción y publicación de la entrada del Blog de Experiencia Laboral, “Aprendizaje Colaborativo en Entornos de Prueba”.
   - Creación y configuración de etiquetas en el blog, asignándolas a las entradas según las tecnologías y temas tratados.
