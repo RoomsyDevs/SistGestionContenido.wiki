@@ -58,6 +58,7 @@ Durante el Sprint 2 se mantienen los roles definidos en el Sprint anterior.
   - En el Home se añadieron botones en la sección creada en el sprint anterior: *“Servicios que ofrecemos en RoomsyDevs”*, enlazando directamente a cada servicio.
   - Se añadió la tienda en la barra de navegación.  
   - Creación de un cupón de descuento funcional y publicación como aviso destacado en la tienda.
+  - Cree las páginas individuales de las tecnologías Hosting y Dominio y HTML.
 
 - **Aguirre, Griselda Leonor** - Página **Blog Técnico** Categoria **Experiencia**
   - Creación y vinculación de la categoría “Experiencia” para el blog Experiencia Laboral.
