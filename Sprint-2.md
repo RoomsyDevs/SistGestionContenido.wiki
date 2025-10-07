@@ -45,7 +45,7 @@ Durante el Sprint 2 se mantienen los roles definidos en el Sprint anterior.
   - Añadí las tecnologías faltantes usadas por el equipo. (**HTML**, **CSS**, **Python**, **Bootstrap** y **MySQL**)
   - Incorporé un botón "**Saber más**" que linkea hacia las páginas propias de la tecnologías.
   - Definí el estilo base de las páginas individuales de Tecnologías (estructura, diseño, formato visual - ¿Qué es? ¿Para qué sirve? ¿Cómo la usamos en RoomsyDevs?).
-  - Cree la página individual de las tecnologías **Wordpress**, **Xampp** y **GitHub**.
+  - Cree la página individual de las tecnologías *Wordpress*, *Xampp*, *GitHub* y *Elementor*.
   - Agregué el submenú que se despliega de **Tecnologías**. 
 
 - **Lorenzati, María Florencia** – Página **WooCommerce**  
