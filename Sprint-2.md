@@ -1,4 +1,4 @@
-# Sprint 0 – RoomsyDevs: Contenido Técnico y Finalización
+# Sprint 2 – RoomsyDevs: Contenido Técnico y Finalización
 **Apertura:** viernes, 26 septiembre 2025, 12:00 AM 
 **Cierre:** jueves, 9 octubre 2025, 11:59 PM  
 
@@ -58,7 +58,7 @@ Durante el Sprint 2 se mantienen los roles definidos en el Sprint anterior.
   - En el Home se añadieron botones en la sección creada en el sprint anterior: *“Servicios que ofrecemos en RoomsyDevs”*, enlazando directamente a cada servicio.
   - Se añadió la tienda en la barra de navegación.  
   - Creación de un cupón de descuento funcional y publicación como aviso destacado en la tienda.
-  - Creación de las páginas individuales de las tecnologías Hosting y Dominio y HTML.
+  - Creación de las páginas individuales de las tecnologías Hosting y Dominio y HTML, se añadieron al submenú de tecnologías.
   - Redacción del documento ABP.
 
 - **Aguirre, Griselda Leonor** - Página **Blog Técnico** Categoria **Experiencia**
