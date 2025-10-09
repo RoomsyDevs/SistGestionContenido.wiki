@@ -76,6 +76,7 @@ Durante el Sprint 2 se mantienen los roles definidos en el Sprint anterior.
   - Modificación del mapa de ubicación, adaptándolo para mostrar la ciudad de Córdoba.
   - Redacción de una entrada de blog enfocada en la organización y productividad en proyectos.
   - Creación y asignación de etiquetas relacionadas con tecnologías en las entradas del blog.
+  - Paginas individuales de MySQL y Bootstrap
   - Verificación de funcionamiento de enlaces y formularios.
 
 - Martinez, Desiree Sofia -Página **-**
