@@ -51,7 +51,7 @@ Durante el Sprint 2 se mantienen los roles definidos en el Sprint anterior.
   - Redacción del documento ABP.
   - Participación en el testeo general del sitio, revisando enlaces internos, menús, idioma y redacción para garantizar coherencia. Se probó en distintos dispositivos y con Responsively App. Se corrigieron estilos de submenús con CSS por diferencias de color entre vistas, asegurando legibilidad y diseño uniforme.
   - Instalación de plugins (**Simple History**, **WP 2FA**, **Really Simple Security**, **NinjaFirewall**).
-  - Enlace logo de **Footer** para que redirija hacia el **Home**.
+  - Enlacé logo de **Footer** para que redirija hacia el **Home**.
 
 - **Lorenzati, María Florencia**  
   - Instalación y activación del plugin WooCommerce para gestionar productos tipo servicio.  
