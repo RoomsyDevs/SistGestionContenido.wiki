@@ -68,6 +68,14 @@ Durante el Sprint 2 se mantienen los roles definidos en el Sprint anterior.
   - Elaboración y redacción de las descripciones de las tecnologías CSS y Python, con estructura explicativa (¿Qué es? ¿Para qué sirve? ¿Cómo la usamos en RoomsyDevs?).
   - Participación en el testeo general del sitio, revisando enlaces internos, menús, idioma y redacción de las secciones para garantizar coherencia. 
 
-- Alonzo, María Agustina - Página **-**
+- **Alonzo, María Agustina** - Página **Contacto** Páginas **Bootstrap** y **MySQL**
+ 
+  -Creación de la página de Contacto, incluyendo el formulario funcional mediante Contact Form 7 y almacenamiento de las respuestas con     Flamingo.
+  - Instalacion y activacion de los plugins mencionados anteriormente, asi como el descartar plugins innecesarios.
+  -Asociación de un correo electrónico al formulario y verificación de que cada entrada se reciba correctamente.
+  -Modificación del mapa de ubicación, adaptándolo para mostrar la ciudad de Córdoba.
+  -Redacción de una entrada de blog enfocada en la organización y productividad en proyectos.
+  -Creación y asignación de etiquetas relacionadas con tecnologías en las entradas del blog.
+  -Verificación de funcionamiento de enlaces y formularios.
 
 - Martinez, Desiree Sofia -Página **-**
