@@ -70,7 +70,7 @@ Durante el Sprint 2 se mantienen los roles definidos en el Sprint anterior.
 
 - **Alonzo, María Agustina** - Página **Contacto** Páginas **Bootstrap** y **MySQL**
  
-  -Creación de la página de Contacto, incluyendo el formulario funcional mediante Contact Form 7 y almacenamiento de las respuestas con     Flamingo.
+  - Creación de la página de Contacto, incluyendo el formulario funcional mediante Contact Form 7 y almacenamiento de las respuestas con     Flamingo.
   - Instalacion y activacion de los plugins mencionados anteriormente, asi como el descartar plugins innecesarios.
   - Asociación de un correo electrónico al formulario y verificación de que cada entrada se reciba correctamente.
   - Modificación del mapa de ubicación, adaptándolo para mostrar la ciudad de Córdoba.
