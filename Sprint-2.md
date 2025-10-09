@@ -67,6 +67,7 @@ Durante el Sprint 2 se mantienen los roles definidos en el Sprint anterior.
   - Creación y configuración de etiquetas en el blog, asignándolas a las entradas según las tecnologías y temas tratados.
   - Elaboración y redacción de las descripciones de las tecnologías CSS y Python, con estructura explicativa (¿Qué es? ¿Para qué sirve? ¿Cómo la usamos en RoomsyDevs?).
   - Participación en el testeo general del sitio, revisando enlaces internos, menús, idioma y redacción de las secciones para garantizar coherencia. 
+  - Elaboración del Poster.
 
 - **Alonzo, María Agustina** - Página **Contacto** Páginas **Bootstrap** y **MySQL**
  
