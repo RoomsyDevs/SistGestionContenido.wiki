@@ -42,14 +42,14 @@ Desarrollar el contenido técnico del sitio RoomsyDevs, incluyendo las tecnolog�
 
 Durante el Sprint 2 se mantienen los roles definidos en el Sprint anterior.
 
-- **Bentivoglio, Ignacio Martín** - Página **Tecnologías** (actualización)
+- **Bentivoglio, Ignacio Martín**
   - Añadí las tecnologías faltantes usadas por el equipo. (**HTML**, **CSS**, **Python**, **Bootstrap** y **MySQL**)
   - Incorporé un botón "**Saber más**" que linkea hacia las páginas propias de la tecnologías.
   - Definí el estilo base de las páginas individuales de Tecnologías (estructura, diseño, formato visual - ¿Qué es? ¿Para qué sirve? ¿Cómo la usamos en RoomsyDevs?).
   - Cree la página individual de las tecnologías *Wordpress*, *Xampp*, *GitHub* y *Elementor*.
   - Agregué el submenú que se despliega de **Tecnologías**. 
 
-- **Lorenzati, María Florencia** – Página **WooCommerce**  
+- **Lorenzati, María Florencia**  
   - Instalación y activación del plugin WooCommerce para gestionar productos tipo servicio.  
   - Creación de productos tipo servicio (UX/UI, Arquitectura de Sistemas, Branding, Desarrollo de Software, etc.).  
   - Asignación de categorías y subcategorías para organizar los servicios.  
@@ -64,7 +64,7 @@ Durante el Sprint 2 se mantienen los roles definidos en el Sprint anterior.
   - Participación en el testeo general del sitio, revisando enlaces internos, menús, idioma y redacción para garantizar coherencia. Se probó en distintos dispositivos y con Responsively App. Se corrigieron estilos de submenús con CSS por diferencias de color entre vistas, asegurando legibilidad y diseño uniforme.
 
 
-- **Aguirre, Griselda Leonor** - Página **Blog Técnico** Categoria **Experiencia**
+- **Aguirre, Griselda Leonor**
   - Creación y vinculación de la categoría “Experiencia” para el blog Experiencia Laboral.
   - Creación, redacción y publicación de la entrada del Blog de Experiencia Laboral, “Aprendizaje Colaborativo en Entornos de Prueba” y "Desarrollo de Sitios Web con Propósitos".
   - Creación y configuración de etiquetas en el blog, asignándolas a las entradas según las tecnologías y temas tratados.
@@ -72,7 +72,7 @@ Durante el Sprint 2 se mantienen los roles definidos en el Sprint anterior.
   - Participación en el testeo general del sitio, revisando enlaces internos, menús, idioma y redacción de las secciones para garantizar coherencia. 
   - Elaboración del Poster.
 
-- **Alonzo, María Agustina** - Página **Contacto** Páginas **Bootstrap** y **MySQL**
+- **Alonzo, María Agustina**
  
   - Creación de la página de Contacto, incluyendo el formulario funcional mediante Contact Form 7 y almacenamiento de las respuestas con     Flamingo.
   - Instalacion y activacion de los plugins mencionados anteriormente, asi como el descartar plugins innecesarios.
@@ -83,4 +83,4 @@ Durante el Sprint 2 se mantienen los roles definidos en el Sprint anterior.
   - Paginas individuales de MySQL y Bootstrap
   - Verificación de funcionamiento de enlaces y formularios.
 
-- Martinez, Desiree Sofia -Página **-**
+- **Martinez, Desiree Sofia**
