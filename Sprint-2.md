@@ -5,7 +5,7 @@
 
 ## Objetivo del Sprint
 
--
+Desarrollar el contenido técnico del sitio RoomsyDevs, incluyendo las tecnologías utilizadas por el equipo, blog de experiencias laborales del equipo, etiquetas temáticas y productos en tienda WooCommerce.
 
 ---
 
@@ -30,10 +30,11 @@
 
 ## Actividades realizadas
 
-- 
-- 
-- 
-- 
+- Identificación de las tecnologías utilizadas por el equipo.
+- Creación de páginas individuales para cada tecnología, integradas como submenús en el sitio.
+- Generación de etiquetas por tecnología y por área de servicio.
+- Redacción y publicación de tres entradas en el blog de experiencias laborales.
+- Implementación de la tienda WooCommerce de 4 servicios, con imágenes y descripciones.
 
 ---
 
