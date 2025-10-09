@@ -47,7 +47,9 @@ Durante el Sprint 2 se mantienen los roles definidos en el Sprint anterior.
   - Incorporé un botón "**Saber más**" que linkea hacia las páginas propias de la tecnologías.
   - Definí el estilo base de las páginas individuales de Tecnologías (estructura, diseño, formato visual - ¿Qué es? ¿Para qué sirve? ¿Cómo la usamos en RoomsyDevs?).
   - Cree la página individual de las tecnologías *Wordpress*, *Xampp*, *GitHub* y *Elementor*.
-  - Agregué el submenú que se despliega de **Tecnologías**. 
+  - Agregué el submenú que se despliega de **Tecnologías**.
+  - Redacción del documento ABP.
+  - Participación en el testeo general del sitio, revisando enlaces internos, menús, idioma y redacción para garantizar coherencia. Se probó en distintos dispositivos y con Responsively App. Se corrigieron estilos de submenús con CSS por diferencias de color entre vistas, asegurando legibilidad y diseño uniforme.
 
 - **Lorenzati, María Florencia**  
   - Instalación y activación del plugin WooCommerce para gestionar productos tipo servicio.  
