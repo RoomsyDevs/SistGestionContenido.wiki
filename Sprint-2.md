@@ -61,6 +61,8 @@ Durante el Sprint 2 se mantienen los roles definidos en el Sprint anterior.
   - Creación de un cupón de descuento funcional y publicación como aviso destacado en la tienda.
   - Creación de las páginas individuales de las tecnologías Hosting y Dominio y HTML, se añadieron al submenú de tecnologías.
   - Redacción del documento ABP.
+  - Participación en el testeo general del sitio, revisando enlaces internos, menús, idioma y redacción para garantizar coherencia. Se probó en distintos dispositivos y con Responsively App. Se corrigieron estilos de submenús con CSS por diferencias de color entre vistas, asegurando legibilidad y diseño uniforme.
+
 
 - **Aguirre, Griselda Leonor** - Página **Blog Técnico** Categoria **Experiencia**
   - Creación y vinculación de la categoría “Experiencia” para el blog Experiencia Laboral.
